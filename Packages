@@ -1,0 +1,19 @@
+Package: com.carflex.adaptive
+Architecture: iphoneos-arm64e
+Version: 0.1.0-3
+Section: Tweaks
+Maintainer: CarFlex Project
+Installed-Size: 284
+Depends: ellekit, firmware (>= 15.0), firmware (<< 16.0)
+Conflicts: com.carflex.splitprobe, com.carflex.launcher
+Filename: debs/com.carflex.adaptive_0.1.0-3_iphoneos-arm64e.deb
+Size: 59928
+MD5sum: 54e772c2f0167fb25127730be4652573
+SHA1: 691a9263ebae4ba2397a24c00328269ffa3a2c50
+SHA256: ff5bc2df9e94d28747f2d7d4046a5e727d77a33fe376337aa2dfcae45a43242f
+SHA512: a457c85b6938f28a04f94c63635aa039bd6c2fab65ce47669a504d4efb6c4c11d21f6de08766d93704a5a59935c8b6350dbb139d2558c50cb61e7948aa2a2f7c
+Description: Vietnamese layout manager and experimental live CarPlay host compositor for iOS 15. Requires two interactive app scenes supplied by CarPlay.
+Name: CarFlex Adaptive
+Icon: https://raw.githubusercontent.com/lphuc0258-max/carflex-sileo/main/CydiaIcon.png
+Author: CarFlex Project
+
