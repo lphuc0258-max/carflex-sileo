@@ -1,18 +1,18 @@
 Package: com.carflex.adaptive
 Architecture: iphoneos-arm64e
-Version: 0.1.0-3
+Version: 0.1.0-4
 Section: Tweaks
 Maintainer: CarFlex Project
 Installed-Size: 284
 Depends: ellekit, firmware (>= 15.0), firmware (<< 16.0)
 Conflicts: com.carflex.splitprobe, com.carflex.launcher
-Filename: debs/com.carflex.adaptive_0.1.0-3_iphoneos-arm64e.deb
-Size: 59928
-MD5sum: 54e772c2f0167fb25127730be4652573
-SHA1: 691a9263ebae4ba2397a24c00328269ffa3a2c50
-SHA256: ff5bc2df9e94d28747f2d7d4046a5e727d77a33fe376337aa2dfcae45a43242f
-SHA512: a457c85b6938f28a04f94c63635aa039bd6c2fab65ce47669a504d4efb6c4c11d21f6de08766d93704a5a59935c8b6350dbb139d2558c50cb61e7948aa2a2f7c
-Description: Vietnamese layout manager and experimental live CarPlay host compositor for iOS 15. Requires two interactive app scenes supplied by CarPlay.
+Filename: debs/com.carflex.adaptive_0.1.0-4_iphoneos-arm64e.deb
+Size: 64592
+MD5sum: 473904de91983501b9d83b268221981f
+SHA1: 03cab6f38a98eca9a4d337af114fa7388633bfd6
+SHA256: dd3b08a2ed0ee6648f69631d4dfe41aedb7ad6edb252ece5ee0d623778ac0bf4
+SHA512: 6a03ad538393616c10b5143aa7859421f00da6b53dfdcbd43d3d803fcdf1a2a1b203a266b38753d1e217fbfb8aefe62fb483b32870caa5cecca76a87a1cfebc5
+Description: CarFlex cho iPhone và màn hình CarPlay trên iOS 15, Dopamine + RootHide. Thử nghiệm biểu tượng trên xe. Chia đôi vẫn cần hai phiên ứng dụng đang hoạt động.
 Name: CarFlex Adaptive
 Icon: https://raw.githubusercontent.com/lphuc0258-max/carflex-sileo/main/CydiaIcon.png
 Author: CarFlex Project

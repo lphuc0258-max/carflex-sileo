@@ -1,28 +1,28 @@
 Architectures: iphoneos-arm64e
 Codename: carflex
 Components: main
-Date: Thu, 17 Dec 2026 09:22:58 +0000
+Date: Thu, 17 Dec 2026 09:36:41 +0000
 Description: CarFlex Adaptive for iOS 15 - Dopamine + RootHide
 Label: CarFlex - RootHide
 Origin: CarFlex
 Suite: stable
 MD5Sum:
- cc8c76d74c5f293a1474b37ffeacc811              917 Packages
- ea73387544fe92f97bd49291dc70ddb6              659 Packages.bz2
- 074a3280cded6ee3dc68c9bb3a529325              609 Packages.gz
- 77032639a84b5a383a24746b4be00965              688 Packages.xz
+ 1ce5a9a45fc45d7265fb812ae9f69d32              963 Packages
+ ae14ac5b8ad72bc0bc24058f46f1126c              739 Packages.bz2
+ 6dca679be9e4643fe5c6d2047981716b              682 Packages.gz
+ 1b0634afe42fe1d5ab5ffb180fbe69ef              744 Packages.xz
 SHA1:
- 7115c7c5b363382ba0fb79744928cdf9e13b0b00              917 Packages
- 0af8792e37d7a7c867fa3eba3f86fcb90dc53501              659 Packages.bz2
- db88e69053608046b2d6b0faa91df14e67ce82ee              609 Packages.gz
- c085d840b4a0663c73ef8d7f841f5ba83de62d5e              688 Packages.xz
+ 1b4e98fd05d89718163f78537363a238e7f148fc              963 Packages
+ 746debd0d5b9bf121d17bd122d2100deb1669521              739 Packages.bz2
+ 3edd3341412243cd02e6381c140a67a01afd5368              682 Packages.gz
+ 8a8cb05f30df137e86c2de535de26544ccc661a7              744 Packages.xz
 SHA256:
- 5932f7f3fa00372453c18f8dc4909a4ef7b493171516c7c392152b8ee917c1f4              917 Packages
- d574dcedb425e142fc0c73e98fba2f0e9045e789a98eac1e09465f646586f59d              659 Packages.bz2
- 7e796e09aef9310b663776bfcabad1bacfe585475e6dd10f80710844c9f3e4a7              609 Packages.gz
- 5fc87b4633a29c9f9b1f86a0523d1845a7727648a69a0c5ca338140b29c638d1              688 Packages.xz
+ e7b0df2a694bb545e4056f19f9142650d5d79e18195782c419907e49789b8c4f              963 Packages
+ c59c732af8c5fc7499276e2ca5c5c22c966490536d7521134427dfc5e582467e              739 Packages.bz2
+ f9e180559a4989b7d963fc77112e34b65e145c5341f0bafb9b2aa3d5a5fd9600              682 Packages.gz
+ db178f2b4b7f2d42cc86e01b060b0bb042005b1857e6e2e9fb0dad77392ee331              744 Packages.xz
 SHA512:
- 89824cc251a7472360f435086d053fcb41e9009a8db2ece8eea40321dcb1bde70a516a19229cd73ff00898b741b6551b5ea34f7c4d1e39670de8eda9ee2cad45              917 Packages
- c8012acad2fe4ecde87a99fff05b19f8bdceb9eb4a1bc7bec4f5735db8b3db37ae38dc7324e2adf200cecadbe2df228e3011c508415b9697e582ed4ea9e24a45              659 Packages.bz2
- 0aab0f95af56dff927712ac876d3399b3d98f3182c435a14a42e0b682452493c96211a2f3ab24a5726516259590a724461f92ab040922086dd60a916fc793ed0              609 Packages.gz
- 47b5289d22af6c367fc66765350ef361ccca21d7b1f5ce0eaba2e76c434def80cda857127c74282ed3e95b981f782ca48d77bcf2084b8e91054ad77dccc4eca5              688 Packages.xz
+ 8027eadfc70fa1e8c6ceb1965d7f24cdb66fac3ccdc0f1e7e5183ee5888a32546e7570c192734fba87eb94f91e9c65ff0daaeb16b79a2a886076ad5c129176b9              963 Packages
+ 286e30add5ccf3eaca05fc2fda27fc39b01e5075791266a4f6b962feb94ec9d9cc7bd2c46306cab0b28a8c1f0e769b72ea9af00ec074ae24cf730d6aef64f687              739 Packages.bz2
+ 5b4229f7b2850de314e2819079941cff00b61d5a6a61f3095a1ae76d46e3756b7dc4089d64c8700ee612698101d256a8fac5cc88b1629d59e0620b1dc6336228              682 Packages.gz
+ 080cbf65b4b2977ea66e5023567c42f3a0a66142f8f757c27ab5247bae4d37f61bdc02428ba20e767dfea2df2f6df93b106c1152a3c9cfddf24f18e26eefa5fd              744 Packages.xz
